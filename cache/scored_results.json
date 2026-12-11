@@ -1,5 +1,5 @@
 {
-  "scored_at": "2026-12-10T23:20:01",
+  "scored_at": "2026-12-11T00:09:13",
   "pool_refreshed_at": "2026-12-04T06:58:55",
   "pool_size": 35,
   "market_context": {
@@ -9,7 +9,7 @@
     "US": {
       "status": "NO_DATA"
     },
-    "computed_at": "2026-12-10T23:20:01"
+    "computed_at": "2026-12-11T00:09:13"
   },
   "rows": [
     {
