@@ -1,5 +1,5 @@
 {
-  "scored_at": "2026-12-18T13:11:55",
+  "scored_at": "2026-12-18T13:50:57",
   "pool_refreshed_at": "2026-12-04T06:58:55",
   "pool_size": 35,
   "market_context": {
@@ -9,7 +9,7 @@
     "US": {
       "status": "NO_DATA"
     },
-    "computed_at": "2026-12-18T13:11:55"
+    "computed_at": "2026-12-18T13:50:57"
   },
   "rows": [
     {
@@ -1095,6 +1095,46 @@
       "fresh_breakout": false
     },
     {
+      "symbol": "GRMN",
+      "display": "GRMN",
+      "asset_type": "STOCK_US",
+      "market": "US",
+      "tv_symbol": "GRMN",
+      "last_price": 289.2200012207031,
+      "pivot_price": 313.06767061031553,
+      "base_pattern": "cup-handle",
+      "base_length_weeks": 16,
+      "base_depth_pct": 27.29095038381199,
+      "vcp_contractions": 4,
+      "rs_3m_percentile": 43.61702127659575,
+      "rs_6m_percentile": 80.80000000000001,
+      "avg_volume_50d": 803562.0,
+      "tight_5d_range_pct": 4.5121318504560595,
+      "bb_squeeze_recent": true,
+      "earnings_next_date": "2027-02-17",
+      "atr_20": 8.846640323190185,
+      "slope_50dma_3m_pct": 4.712664666883062,
+      "score": 56,
+      "breakdown": {
+        "volume": 18,
+        "rs": 8,
+        "base": 15,
+        "trend": 10,
+        "breakout": 5,
+        "momentum": 0
+      },
+      "action": "MONITOR",
+      "vol_multiplier": 2.82,
+      "today_close": 273.2699890136719,
+      "today_vol": 2263441.0,
+      "pct_to_pivot": -12.71,
+      "stop": 295.37,
+      "t1": 330.76,
+      "t2": 348.45,
+      "notes": [],
+      "fresh_breakout": false
+    },
+    {
       "symbol": "DAL",
       "display": "DAL",
       "asset_type": "STOCK_US",
@@ -1371,46 +1411,6 @@
       "stop": 348.71,
       "t1": 410.55,
       "t2": 441.47,
-      "notes": [],
-      "fresh_breakout": false
-    },
-    {
-      "symbol": "GRMN",
-      "display": "GRMN",
-      "asset_type": "STOCK_US",
-      "market": "US",
-      "tv_symbol": "GRMN",
-      "last_price": 289.2200012207031,
-      "pivot_price": 313.06767061031553,
-      "base_pattern": "cup-handle",
-      "base_length_weeks": 16,
-      "base_depth_pct": 27.29095038381199,
-      "vcp_contractions": 4,
-      "rs_3m_percentile": 43.61702127659575,
-      "rs_6m_percentile": 80.80000000000001,
-      "avg_volume_50d": 803562.0,
-      "tight_5d_range_pct": 4.5121318504560595,
-      "bb_squeeze_recent": true,
-      "earnings_next_date": "2027-02-17",
-      "atr_20": 8.846640323190185,
-      "slope_50dma_3m_pct": 4.712664666883062,
-      "score": 33,
-      "breakdown": {
-        "volume": 0,
-        "rs": 8,
-        "base": 15,
-        "trend": 10,
-        "breakout": 0,
-        "momentum": 0
-      },
-      "action": "PASS",
-      "vol_multiplier": 0.73,
-      "today_close": 273.1600036621094,
-      "today_vol": 587600.0,
-      "pct_to_pivot": -12.75,
-      "stop": 295.37,
-      "t1": 330.76,
-      "t2": 348.45,
       "notes": [],
       "fresh_breakout": false
     }
