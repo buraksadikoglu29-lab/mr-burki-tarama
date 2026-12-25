@@ -1,5 +1,5 @@
 {
-  "scored_at": "2026-12-25T14:11:22",
+  "scored_at": "2026-12-25T14:45:58",
   "pool_refreshed_at": "2026-12-04T06:58:55",
   "pool_size": 35,
   "market_context": {
@@ -9,7 +9,7 @@
     "US": {
       "status": "NO_DATA"
     },
-    "computed_at": "2026-12-25T14:11:22"
+    "computed_at": "2026-12-25T14:45:58"
   },
   "rows": [
     {
@@ -1223,6 +1223,46 @@
       "fresh_breakout": false
     },
     {
+      "symbol": "DAL",
+      "display": "DAL",
+      "asset_type": "STOCK_US",
+      "market": "US",
+      "tv_symbol": "DAL",
+      "last_price": 84.0,
+      "pivot_price": 95.17662466130271,
+      "base_pattern": "cup-handle",
+      "base_length_weeks": 22,
+      "base_depth_pct": 31.39022012869023,
+      "vcp_contractions": 5,
+      "rs_3m_percentile": 68.61702127659575,
+      "rs_6m_percentile": 32.800000000000004,
+      "avg_volume_50d": 6398040.0,
+      "tight_5d_range_pct": 4.607146126883371,
+      "bb_squeeze_recent": true,
+      "earnings_next_date": "2027-01-13",
+      "atr_20": 2.8506482979714867,
+      "slope_50dma_3m_pct": -4.255320484650747,
+      "score": 53,
+      "breakdown": {
+        "volume": 18,
+        "rs": 0,
+        "base": 15,
+        "trend": 10,
+        "breakout": 10,
+        "momentum": 0
+      },
+      "action": "MONITOR",
+      "vol_multiplier": 2.94,
+      "today_close": 84.4198989868164,
+      "today_vol": 18791678.0,
+      "pct_to_pivot": -11.3,
+      "stop": 89.48,
+      "t1": 100.88,
+      "t2": 106.58,
+      "notes": [],
+      "fresh_breakout": false
+    },
+    {
       "symbol": "TRI",
       "display": "TRI",
       "asset_type": "STOCK_US",
@@ -1379,46 +1419,6 @@
       "stop": 55.11,
       "t1": 62.25,
       "t2": 65.82,
-      "notes": [],
-      "fresh_breakout": false
-    },
-    {
-      "symbol": "DAL",
-      "display": "DAL",
-      "asset_type": "STOCK_US",
-      "market": "US",
-      "tv_symbol": "DAL",
-      "last_price": 84.0,
-      "pivot_price": 95.17662466130271,
-      "base_pattern": "cup-handle",
-      "base_length_weeks": 22,
-      "base_depth_pct": 31.39022012869023,
-      "vcp_contractions": 5,
-      "rs_3m_percentile": 68.61702127659575,
-      "rs_6m_percentile": 32.800000000000004,
-      "avg_volume_50d": 6398040.0,
-      "tight_5d_range_pct": 4.607146126883371,
-      "bb_squeeze_recent": true,
-      "earnings_next_date": "2027-01-13",
-      "atr_20": 2.8506482979714867,
-      "slope_50dma_3m_pct": -4.255320484650747,
-      "score": 25,
-      "breakdown": {
-        "volume": 0,
-        "rs": 0,
-        "base": 15,
-        "trend": 10,
-        "breakout": 0,
-        "momentum": 0
-      },
-      "action": "PASS",
-      "vol_multiplier": 0.24,
-      "today_close": 84.25,
-      "today_vol": 1525300.0,
-      "pct_to_pivot": -11.48,
-      "stop": 89.48,
-      "t1": 100.88,
-      "t2": 106.58,
       "notes": [],
       "fresh_breakout": false
     }
